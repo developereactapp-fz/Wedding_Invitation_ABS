@@ -39,11 +39,12 @@ body {
 /* ── LANTERNS ── */
 #lantern-layer {
   position:fixed; top:0; left:0; right:0;
-  height:100vh; pointer-events:none; z-index:50; overflow:hidden;
+  height:200px; pointer-events:none; z-index:1000; overflow:hidden;
 }
 .lantern {
   position:absolute;
   will-change:transform,opacity;
+  z-index: 1001;
 }
 
 @keyframes lanternFlicker {
@@ -183,7 +184,8 @@ body {
 }
 
 .hero-top-line {
-  position:absolute; top:0; left:0; right:0; height:5px;
+  position:fixed; top:0; left:0; right:0; height:5px;
+  z-index: 1002;
   background:linear-gradient(90deg,transparent,var(--gold),var(--emerald-lt),var(--gold),transparent);
   animation:shimmerLine 3s ease-in-out infinite;
 }
@@ -522,7 +524,7 @@ footer {
 }
 
 /* ── REVEAL ── */
-.reveal { opacity:0; transform:translateY(28px); transition:opacity 0.9s ease, transform 0.9s ease; }
+.reveal { opacity:1; transform:translateY(0); transition:opacity 0.9s ease, transform 0.9s ease; }
 .reveal.on { opacity:1; transform:translateY(0); }
 .reveal.d1{transition-delay:0.1s;} .reveal.d2{transition-delay:0.22s;}
 .reveal.d3{transition-delay:0.34s;} .reveal.d4{transition-delay:0.46s;}

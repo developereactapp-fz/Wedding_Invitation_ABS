@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import React from 'react';
 
 const LANTERN_CONFIGS = [
   { x: 2, baseTop: 4, size: 42, hue: 0 },
@@ -46,47 +46,17 @@ const makeLanternSVG = (size, hue) => {
 };
 
 const LanternLayer = () => {
-  const lanternRefs = useRef([]);
-
-  useEffect(() => {
-    const updateLanterns = () => {
-      const scrollY = window.scrollY;
-      const maxScroll = document.body.scrollHeight - window.innerHeight;
-      const progress = Math.min(scrollY / (maxScroll * 0.55), 1);
-      const vH = window.innerHeight;
-
-      lanternRefs.current.forEach(({ el, cfg }, i) => {
-        if (!el) return;
-        const descent = progress * vH * 0.68;
-        const top = cfg.baseTop + descent + Math.sin(i * 0.9) * scrollY * 0.035;
-        let opacity = 1;
-        if (top > vH * 0.58) {
-          opacity = Math.max(0, 1 - (top - vH * 0.58) / (vH * 0.22));
-        }
-        el.style.top = top + 'px';
-        el.style.opacity = opacity;
-      });
-    };
-
-    window.addEventListener('scroll', updateLanterns, { passive: true });
-    updateLanterns();
-
-    return () => window.removeEventListener('scroll', updateLanterns);
-  }, []);
-
   return (
     <div id="lantern-layer">
       {LANTERN_CONFIGS.map((cfg, i) => (
         <div
           key={i}
-          ref={(el) => { if (el) lanternRefs.current[i] = { el, cfg }; }}
           className="lantern"
           style={{
             left: cfg.x + '%',
-            top: cfg.baseTop + 'px',
+            top: (cfg.baseTop * 1.5) + 'px',
             transform: 'translateX(-50%)',
-            animationDuration: (1.8 + (i % 4) * 0.4) + 's',
-            animationDelay: (i * 0.22) + 's',
+            animation: `lanternFlicker ${2 + (i % 3)}s ease-in-out ${i * 0.1}s infinite alternate`,
           }}
           dangerouslySetInnerHTML={{ __html: makeLanternSVG(cfg.size, cfg.hue) }}
         />
