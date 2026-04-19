@@ -1,6 +1,7 @@
 import React from 'react';
 
 const LANTERN_CONFIGS = [
+  // Top layer
   { x: 2, baseTop: 4, size: 42, hue: 0 },
   { x: 11, baseTop: 8, size: 30, hue: 8 },
   { x: 21, baseTop: 2, size: 36, hue: -5 },
@@ -11,6 +12,18 @@ const LANTERN_CONFIGS = [
   { x: 79, baseTop: 2, size: 36, hue: -4 },
   { x: 89, baseTop: 8, size: 30, hue: 6 },
   { x: 98, baseTop: 4, size: 42, hue: 0 },
+  
+  // Middle sections
+  { x: 5, baseTop: 800, size: 32, hue: 2 },
+  { x: 92, baseTop: 1200, size: 38, hue: -2 },
+  { x: 15, baseTop: 1800, size: 30, hue: 5 },
+  { x: 85, baseTop: 2400, size: 35, hue: -5 },
+  { x: 8, baseTop: 3000, size: 40, hue: 3 },
+  { x: 90, baseTop: 3600, size: 32, hue: -3 },
+  
+  // Bottom section
+  { x: 12, baseTop: 4200, size: 34, hue: 4 },
+  { x: 88, baseTop: 4800, size: 36, hue: -4 },
 ];
 
 const makeLanternSVG = (size, hue) => {
