@@ -16,19 +16,19 @@ function Events() {
           <div className="event-card reveal d2">
             <span className="event-icon">🌙</span>
             <h3 className="event-name">Nikah Ceremony</h3>
-            <p className="event-date">October 18, 2026</p>
-            <p className="event-venue">Grand Jamia Masjid</p>
-            <p className="event-time">11:00 AM onwards</p>
-            <a href="https://maps.google.com" className="event-link">VIEW MAP</a>
+            <p className="event-date">July 12, 2026</p>
+            <p className="event-venue">SSM Mahal, Rameshwaram</p>
+            <p className="event-time">Nikkah Time: 11:00 AM</p>
+            <a href="https://share.google/GmXzq9qTt46gh7mIc" className="event-link">VIEW MAP</a>
           </div>
           
           <div className="event-card reveal d3">
             <span className="event-icon">✨</span>
-            <h3 className="event-name">Walima Reception</h3>
-            <p className="event-date">October 19, 2026</p>
-            <p className="event-venue">Istanbul Banquet Hall</p>
-            <p className="event-time">07:00 PM onwards</p>
-            <a href="https://maps.google.com" className="event-link">VIEW MAP</a>
+            <h3 className="event-name">Valima Reception</h3>
+            <p className="event-date">July 19, 2026</p>
+            <p className="event-venue">Baithussalaam Mahal, Eruvadi</p>
+            <p className="event-time">Valima Time: 12:00 PM onwards</p>
+            <a href="https://share.google/CHrJQT6miTJxVTuyl" className="event-link">VIEW MAP</a>
           </div>
         </div>
       </div>

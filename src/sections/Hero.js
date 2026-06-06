@@ -47,10 +47,10 @@ const Hero = () => {
 
       <div className="hero-text" ref={textRef}>
         <p className="hero-bismillah">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
-        <div className="hero-name">ZAID</div>
+        <div className="hero-name">ABSAR SHEIK MOHIDEEN</div>
         <div className="hero-weds">W &ensp; E &ensp; D &ensp; S</div>
-        <div className="hero-name2">FATIMA</div>
-        <p className="hero-date-line">18 · 10 · 2026 &nbsp;·&nbsp; Grand Jamia Masjid, Istanbul Banquet Hall</p>
+        <div className="hero-name2">JENEFA</div>
+        <p className="hero-date-line">12 · 07 · 2026 &nbsp;·&nbsp; S S M Mahal, Rameshwaram</p>
       </div>
 
       <div className="scroll-cue">

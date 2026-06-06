@@ -32,7 +32,7 @@ function Blessing() {
         </p>
 
         <div className="big-names reveal d5">
-          ZAID <span className="big-and">WEDDS</span> FATIMA
+          ABSAR SHEIK MOHIDEEN <span className="big-and">WEDDS</span> JENEFA
         </div>
       </div>
     </section>

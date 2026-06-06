@@ -37,7 +37,7 @@ function Details() {
             <span className="detail-icon">📸</span>
             <p className="detail-label">Photography</p>
             <p className="detail-value">Open Access</p>
-            <p className="detail-sub">Share your photos with #ZaidFatima</p>
+            <p className="detail-sub">Share your photos with #AbsarJeneefa</p>
           </div>
         </div>
       </div>

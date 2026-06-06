@@ -15,13 +15,13 @@ function CoupleScene() {
         
         <div className="couple-names-row reveal d2" style={{ marginBottom: '60px' }}>
           <div className="person-block">
-            <h3 className="c-name">Zaid</h3>
+            <h3 className="c-name">Absar Sheik Mohideen</h3>
             <p className="c-role">GROOM</p>
             <p className="c-bio">A journey of a thousand miles begins with a single step, and I'm glad to take that step with you.</p>
           </div>
           
           <div className="person-block">
-            <h3 className="c-name">Fatima</h3>
+            <h3 className="c-name">Jeneefa</h3>
             <p className="c-role">BRIDE</p>
             <p className="c-bio">Finding the one who makes your heart feel at home is the greatest blessing of all.</p>
           </div>

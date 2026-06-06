@@ -149,26 +149,33 @@ body {
   text-shadow: 0 0 30px rgba(201,168,76,0.5);
 }
 .hero-name {
-  font-family:'Cinzel Decorative', serif;
-  font-size:clamp(2.6rem, 7.5vw, 6rem);
-  font-weight:400; color:var(--white);
-  line-height:1; letter-spacing:0.06em;
-  text-shadow:0 0 80px rgba(201,168,76,0.5), 0 4px 40px rgba(0,0,0,0.8);
+  font-family: 'Cinzel Decorative', serif;
+  font-size: clamp(2.6rem, 7.5vw, 4rem);
+  font-weight: 400;
+  color: var(--white);
+  line-height: 1;
+  letter-spacing: 0.06em;
+  text-shadow: 0 0 80px rgba(201, 168, 76, 0.5), 0 4px 40px rgba(0, 0, 0, 0.8);
   animation: fadeDown 1.5s ease 0.4s both;
 }
 .hero-weds {
-  font-family:'Cinzel', serif;
-  font-size:clamp(0.5rem, 1.4vw, 0.72rem);
-  letter-spacing:0.65em; color:var(--gold-lt);
-  margin:14px 0; opacity:0.75;
-  animation: fadeDown 1.5s ease 0.6s both;
+    font-family: 'Cinzel', serif;
+    font-size: clamp(0.5rem, 1.4vw, 0.92rem);
+    letter-spacing: 0.65em;
+    color: var(--gold-lt);
+    margin: 14px 0;
+    font-weight: 600;
+    opacity: 0.75;
+    animation: fadeDown 1.5s ease 0.6s both;
 }
 .hero-name2 {
-  font-family:'Cinzel Decorative', serif;
-  font-size:clamp(2.6rem, 7.5vw, 6rem);
-  font-weight:400; color:var(--white);
-  line-height:1; letter-spacing:0.06em;
-  text-shadow:0 0 80px rgba(201,168,76,0.5), 0 4px 40px rgba(0,0,0,0.8);
+  font-family: 'Cinzel Decorative', serif;
+  font-size: clamp(2.6rem, 7.5vw, 4rem);
+  font-weight: 400;
+  color: var(--white);
+  line-height: 1;
+  letter-spacing: 0.06em;
+  text-shadow: 0 0 80px rgba(201, 168, 76, 0.5), 0 4px 40px rgba(0, 0, 0, 0.8);
   animation: fadeDown 1.5s ease 0.8s both;
 }
 .hero-date-line {
@@ -276,17 +283,24 @@ body {
   font-size:clamp(2.6rem, 7.5vw, 5.2rem);
   font-weight:400; color:var(--gold-lt);
   line-height:1.05; margin-top:16px;
-  text-shadow:0 0 55px rgba(201,168,76,0.3);
+.event-date {
+  font-family: 'Lora', serif;
+  font-style: italic;
+  font-size: 0.98rem;
+  color: #141313;
+  margin-bottom: 6px;
+  opacity: 0.85;
 }
-.big-and {
-  font-size:0.42em; letter-spacing:0.35em;
   color:var(--emerald-lt); display:block; margin:6px 0;
 }
 
 /* ── COUPLE SCENE ── */
-#couple-scene {
-  position:relative; padding:100px 24px 80px;
-  background:var(--deep); overflow:hidden; text-align:center;
+.event-time {
+  font-family: 'Lora', serif;
+  font-size: 0.72rem;
+  color: #141313;
+  opacity: 0.5;
+  margin-bottom: 18px;
 }
 .couple-scene-bg {
   position:absolute; inset:0;
@@ -370,16 +384,23 @@ body {
   margin-bottom:18px; font-weight:600;
 }
 .event-date {
-  font-family:'Lora', serif; font-style:italic;
-  font-size:0.98rem; color:#1a1a1a; margin-bottom:6px; opacity:0.85;
+  font-family: 'Lora', serif;
+  font-style: italic;
+  font-size: 0.98rem;
+  color: #141313;
+  margin-bottom: 6px;
+  opacity: 0.85;
 }
 .event-venue {
   font-family:'Cinzel', serif; font-size:0.82rem;
   color:var(--emerald-md); margin-bottom:4px; letter-spacing:0.07em;
 }
 .event-time {
-  font-family:'Lora', serif; font-size:0.72rem;
-  color:#1a1a1a; opacity:0.5; margin-bottom:18px;
+  font-family: 'Lora', serif;
+  font-size: 0.72rem;
+  color: #141313;
+  opacity: 0.5;
+  margin-bottom: 18px;
 }
 .event-link {
   font-family:'Cinzel', serif; font-size:0.58rem;
@@ -490,7 +511,7 @@ footer {
 }
 .footer-date {
   font-family:'Cinzel',serif; font-size:0.58rem;
-  letter-spacing:0.38em; color:#333; margin-bottom:28px;
+	letter-spacing:0.38em; color:#fff; margin-bottom:28px;
 }
 .footer-links {
   display:flex; justify-content:center; gap:14px; margin-bottom:28px;
@@ -498,7 +519,7 @@ footer {
 .footer-links a {
   width:40px; height:40px; border:1px solid #222;
   display:flex; align-items:center; justify-content:center;
-  color:#333; font-size:0.58rem; letter-spacing:0.04em;
+  color:#fff; font-size:0.58rem; letter-spacing:0.04em;
   text-decoration:none;
   clip-path:polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
   transition:all 0.3s;
@@ -506,7 +527,7 @@ footer {
 .footer-links a:hover { border-color:var(--gold); color:var(--gold); background:rgba(201,168,76,0.08); }
 .footer-copy {
   font-family:'Lora',serif; font-size:0.58rem;
-  letter-spacing:0.14em; color:#222;
+	letter-spacing:0.14em; color:#fff;
 }
 
 /* ── SEC DECO ── */

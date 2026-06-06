@@ -11,7 +11,7 @@ function RSVP() {
         </p>
         
         <a 
-          href="https://wa.me/1234567890?text=I%20would%20love%20to%20attend%20the%20wedding!" 
+          href="https://wa.me/919361151080?text=I%20would%20love%20to%20attend%20the%20wedding!" 
           className="wa-btn reveal d3"
           target="_blank"
           rel="noopener noreferrer"

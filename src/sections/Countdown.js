@@ -6,7 +6,7 @@ function Countdown() {
   });
 
   useEffect(() => {
-    const targetDate = new Date('2026-10-18T11:00:00');
+    const targetDate = new Date('2026-07-12T00:00:00');
     
     const timer = setInterval(() => {
       const now = new Date();

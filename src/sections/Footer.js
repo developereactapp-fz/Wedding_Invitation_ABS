@@ -4,8 +4,8 @@ function Footer() {
   return (
     <footer>
       <div className="container">
-        <h3 className="footer-names">ZAID & FATIMA</h3>
-        <p className="footer-date">OCTOBER 18 · 2026</p>
+        <h3 className="footer-names">ABSAR SHEIK MOHIDEEN & JENEFA</h3>
+        <p className="footer-date">JULY 12 · 2026</p>
         
         <div className="footer-links">
           <a href="#hero" aria-label="Home">HOME</a>
